@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>議程 — 成果發表會</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html"><span id="nav-school">數資班</span> 成發</a>
+      <nav class="nav-links">
+        <a href="index.html">首頁</a>
+        <a href="projects.html">專題總覽</a>
+        <a href="schedule.html" class="active">議程</a>
+        <a href="info.html">活動資訊</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-head">
+      <h1 class="page-title">活動議程</h1>
+      <p class="page-sub" id="sched-date"></p>
+    </section>
+
+    <section class="section">
+      <div class="schedule-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>第一日</th>
+              <th>第二日</th>
+            </tr>
+          </thead>
+          <tbody id="schedule-body"></tbody>
+        </table>
+      </div>
+      <p class="empty-note">※ 實際行程以現場公告為準。</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">聯絡資訊</h2>
+      <div class="contact-grid" id="contact-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p id="footer-text"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

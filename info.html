@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>活動資訊 — 成果發表會</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html"><span id="nav-school">數資班</span> 成發</a>
+      <nav class="nav-links">
+        <a href="index.html">首頁</a>
+        <a href="projects.html">專題總覽</a>
+        <a href="schedule.html">議程</a>
+        <a href="info.html" class="active">活動資訊</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-head">
+      <h1 class="page-title">活動資訊</h1>
+    </section>
+
+    <section class="section">
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>活動時間</h3>
+          <p id="info-date"></p>
+          <p id="info-time"></p>
+        </div>
+        <div class="info-card">
+          <h3>活動地點</h3>
+          <p id="info-venue"></p>
+          <p id="info-address"></p>
+          <a id="info-map-link" class="info-link" href="#" target="_blank" rel="noopener">在 Google Maps 查看 →</a>
+        </div>
+        <div class="info-card" id="signup">
+          <h3>報名資訊</h3>
+          <p>報名截止：<span id="info-deadline"></span></p>
+          <a id="info-signup-link" class="btn btn-primary info-signup" href="#" target="_blank" rel="noopener">前往報名表單</a>
+        </div>
+      </div>
+      <p class="empty-note">※ 報名方式與名額以主辦單位公告為準。</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">聯絡資訊</h2>
+      <div class="contact-grid" id="contact-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p id="footer-text"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

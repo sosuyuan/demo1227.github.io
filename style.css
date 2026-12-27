@@ -281,3 +281,161 @@ body {
   .nav-links a { font-size: 0.85rem; }
   .hero { padding: 4rem 1.25rem 3.5rem; }
 }
+
+/* ===== Page header ===== */
+.page-head { padding-bottom: 0.5rem; }
+.page-title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+.page-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 0.7rem;
+  background: var(--gradient);
+  border-radius: 2px;
+}
+.page-sub { color: var(--text-dim); margin-top: 0.75rem; }
+
+/* ===== Filter bar ===== */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+.filter-btn {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  border-radius: 999px;
+  padding: 0.4rem 1.1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.5); }
+.filter-btn.active {
+  color: #081018;
+  background: var(--gradient);
+  border-color: transparent;
+  font-weight: 700;
+}
+
+/* ===== Schedule table ===== */
+.schedule-wrap {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+}
+.schedule-table th,
+.schedule-table td {
+  padding: 0.85rem 1.25rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.schedule-table th {
+  font-size: 0.85rem;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  background: rgba(34, 211, 238, 0.06);
+}
+.schedule-table tr:last-child td { border-bottom: none; }
+.schedule-table td { font-size: 0.95rem; }
+.sched-time {
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+/* ===== Info page ===== */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+.info-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.info-card h3 {
+  font-size: 1rem;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+}
+.info-card p { color: var(--text); }
+.info-link { color: var(--cyan); text-decoration: none; font-size: 0.9rem; }
+.info-link:hover { text-decoration: underline; }
+.info-signup { align-self: flex-start; margin-top: 0.5rem; }
+
+/* ===== Project detail ===== */
+.back-link {
+  display: inline-block;
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+.back-link:hover { color: var(--cyan); }
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 420px) 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.detail-poster-wrap { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); }
+.detail-poster { width: 100%; display: block; }
+.poster-placeholder {
+  aspect-ratio: 4 / 3;
+  background:
+    linear-gradient(135deg, transparent 40%, var(--sc, #22d3ee) 140%),
+    repeating-linear-gradient(45deg, rgba(148, 163, 184, 0.05) 0 10px, transparent 10px 20px),
+    #111827;
+}
+.detail-info { display: flex; flex-direction: column; gap: 0.6rem; }
+.detail-title { font-size: clamp(1.5rem, 3.5vw, 2.1rem); font-weight: 800; line-height: 1.35; }
+.detail-meta, .detail-members, .detail-mentors { color: var(--text-dim); font-size: 0.95rem; }
+.detail-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+.tag {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.1rem 0.7rem;
+}
+.detail-actions { margin-top: 0.8rem; }
+.detail-abstract {
+  margin-top: 2.5rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.75rem;
+}
+.detail-abstract h2 {
+  font-size: 1.1rem;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+.detail-abstract p { color: var(--text); white-space: pre-wrap; }
+
+.empty-note { color: var(--text-dim); font-size: 0.9rem; margin-top: 1rem; }
+.empty-note a { color: var(--cyan); }
+
+@media (max-width: 760px) {
+  .detail-layout { grid-template-columns: 1fr; }
+}
