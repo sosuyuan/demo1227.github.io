@@ -53,6 +53,12 @@ function renderHero(ev) {
   setText("hero-title", `${ev.edition}專題成果發表會`);
   setText("hero-theme", ev.theme ? `「${ev.theme}」` : "");
   setText("hero-tagline", ev.tagline || "");
+  setText("hero-tagline-zh", ev.tagline_zh || "");
+  if (ev.mission) setText("mission-text", ev.mission);
+  if (ev.notice) {
+    const n = document.getElementById("info-notice");
+    if (n) n.textContent = ev.notice;
+  }
   setText("hero-date", ev.date || "");
   setText("hero-time", ev.time || "");
   setText("hero-venue", ev.venue || "");
