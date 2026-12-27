@@ -1,0 +1,46 @@
+{
+  "event": {
+    "school": "○○高級中學",
+    "class_name": "數理資優班",
+    "edition": "第 40 屆",
+    "theme": "Lumina",
+    "tagline": "Shine your own light. Illuminate your own way.",
+    "date": "2026 年 6 月 4 日（三）～ 6 月 5 日（四）",
+    "time": "12:30 ～ 16:15",
+    "venue": "本校資源大樓五樓",
+    "address": "台北市中正區○○路 56 號",
+    "signup_deadline": "2026 年 5 月 30 日（一）16:00",
+    "signup_url": "https://forms.gle/example",
+    "map_url": "https://goo.gl/maps/example",
+    "contacts": {
+      "general": "總召：王小明（0912-345-678）",
+      "pr": "公關：陳小華（0923-456-789）",
+      "instagram": "@example_official",
+      "email": "example@gmail.com"
+    }
+  },
+  "schedule": [
+    { "time": "12:30 ~ 13:00", "day1": "參加人員報到", "day2": "參加人員報到" },
+    { "time": "13:00 ~ 13:15", "day1": "開幕式", "day2": "開幕式" },
+    { "time": "13:15 ~ 14:00", "day1": "上半場專題簡報", "day2": "上半場專題簡報" },
+    { "time": "14:00 ~ 14:15", "day1": "中場休息", "day2": "中場休息" },
+    { "time": "14:15 ~ 15:00", "day1": "海報展覽與現場導覽", "day2": "海報展覽與現場導覽" },
+    { "time": "15:00 ~ 15:45", "day1": "下半場專題簡報", "day2": "下半場專題簡報" },
+    { "time": "15:45 ~ 16:00", "day1": "第一日結束", "day2": "閉幕式" }
+  ],
+  "projects": [
+    {
+      "id": "phy-01",
+      "title": "探討蝴蝶的獨特飛行",
+      "subject": "物理",
+      "session": "6月4日 上半場",
+      "order": 1,
+      "members": ["郭哲明", "陳銓", "廖庭毅"],
+      "mentors": ["王老師"],
+      "abstract": "本研究探討蝴蝶飛行時翅膀的拍動模式與空氣動力學特性，結合高速攝影與流體力學模擬，分析其如何在低雷諾數環境下產生足夠的升力。",
+      "poster": "assets/poster-phy-01.jpg",
+      "video_url": "https://www.youtube.com/watch?v=example",
+      "tags": ["流體力學", "高速攝影"]
+    }
+  ]
+}
